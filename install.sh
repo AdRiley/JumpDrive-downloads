@@ -6,7 +6,7 @@ from="${JUMPDRIVE_DOWNLOADS:-$from}"
 folder="$(mktemp -d)"
 trap 'rm -rf "$folder"' EXIT
 echo "Downloading JumpDrive. This can take a minute."
-for file in engine-6b1d9928d.tar.gz game-19.tar.gz; do
+for file in engine-6b1d9928d.tar.gz game-20.tar.gz; do
 	curl -fsSL "$from/$file" -o "$folder/$file"
 	tar -C "$folder" -xzf "$folder/$file"
 done
