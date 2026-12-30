@@ -1,5 +1,5 @@
 {
-	"version": 25,
-	"game": {"file": "game-25.tar.gz", "size": 313479, "sha256": "7e20e2d06160a57df5db1e636664fd419ad44d0736ab05a051f43917923ebfc2"},
+	"version": 26,
+	"game": {"file": "game-26.tar.gz", "size": 321054, "sha256": "d6bccb86ed5d2215d2a75958a491e99dbb43985a0cb42e34e316b44233dbe072"},
 	"engine": {"id": "6b1d9928d", "file": "engine-6b1d9928d.tar.gz", "size": 28427613, "sha256": "312527508e0745ef053bcff9062b46e445f179d4c9abff77f1af432b079e5948"}
 }
